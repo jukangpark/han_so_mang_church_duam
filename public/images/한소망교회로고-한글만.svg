@@ -1,0 +1,26 @@
+<svg width="280" height="80" viewBox="0 0 280 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 십자가 아이콘 -->
+  <g transform="translate(40, 40)">
+    <!-- 십자가 배경 원 -->
+    <circle cx="0" cy="0" r="28" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="2"/>
+    
+    <!-- 십자가 -->
+    <g fill="#0ea5e9">
+      <!-- 세로 기둥 -->
+      <rect x="-3" y="-20" width="6" height="40"/>
+      <!-- 가로 기둥 (위쪽 1/3 지점에 위치) -->
+      <rect x="-15" y="-12" width="30" height="6"/>
+    </g>
+  </g>
+  
+  <!-- 한소망교회 텍스트 -->
+  <text x="100" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#0ea5e9">
+    한소망교회
+  </text>
+  
+  <!-- 태그라인 -->
+  <text x="100" y="60" font-family="Arial, sans-serif" font-size="12" fill="#64748b">
+    하나님의 사랑과 소망을 전하는 교회
+  </text>
+</svg>
+

@@ -84,7 +84,7 @@ const Navigation = () => {
               </div>
               <span className="text-xl font-bold text-black">
                 <Image
-                  src="/images/한소망교회로고.svg"
+                  src="/images/한소망교회로고-한글만.svg"
                   alt="한소망교회로고"
                   width={224}
                   height={64}
